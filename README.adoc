@@ -51,5 +51,5 @@ license).
 == Topic with AI in the name
 
 Because people always ask these days: I don't hate AI on any fundamental level, but I love learning
-about and writing software, so balaur is written (and designed), by hand, by me. This entire README
+about and writing software, so balaur is written, and designed, by hand, by me. This entire README
 is also hand-written. I hope that wraps it up.
