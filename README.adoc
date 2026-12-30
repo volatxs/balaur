@@ -23,26 +23,26 @@ you may symlink this package's folder, making it invocable through its name inst
 
 Balaur currently depends on the following JavaScript packages/libraries.
 
-:asciidoctor: https://asciidoctor.org[Asciidoctor.js]
-:asciidoc: https://asciidoc.org[AsciiDoc]
-:commanderjs: https://github.com/tj/commander.js[Commander.js]
-:es-toolkit: https://es-toolkit.dev[es-toolkit]
-:highlightjs: https://highlightjs.org[highlight.js]
-:lightningcss: https://lightningcss.dev[Lightning CSS]
-:mathjax: https://www.mathjax.org[MathJax]
-:luxon: https://moment.github.io/luxon[Luxon]
-:nunjucks: https://mozilla.github.io/nunjucks[Nunjucks]
-:slugify: https://github.com/simov/slugify[slugify]
+:lib-asciidoctorjs: https://asciidoctor.org[Asciidoctor.js]
+:lib-asciidoc: https://asciidoc.org[AsciiDoc]
+:lib-commanderjs: https://github.com/tj/commander.js[Commander.js]
+:lib-es-toolkit: https://es-toolkit.dev[es-toolkit]
+:lib-highlightjs: https://highlightjs.org[highlight.js]
+:lib-lightningcss: https://lightningcss.dev[Lightning CSS]
+:lib-mathjax: https://www.mathjax.org[MathJax]
+:lib-luxon: https://moment.github.io/luxon[Luxon]
+:lib-nunjucks: https://mozilla.github.io/nunjucks[Nunjucks]
+:lib-slugify: https://github.com/simov/slugify[slugify]
 
-* The {asciidoctor} parser and converter for {asciidoc}.
-* The {commanderjs} command-line interface handler.
-* The {es-toolkit} JavaScript utility library.
-* The {highlightjs} syntax highlighting engine.
-* The {lightningcss} CSS minifier.
-* The {mathjax} math rendering engine.
-* The {luxon} date and time handler and formatter.
-* The {nunjucks} templating engine.
-* The {slugify} identifier slugifying library.
+* The {lib-asciidoctorjs} parser and converter for {lib-asciidoc}.
+* The {lib-commanderjs} command-line interface handler.
+* The {lib-es-toolkit} JavaScript utility library.
+* The {lib-highlightjs} syntax highlighting engine.
+* The {lib-lightningcss} CSS minifier.
+* The {lib-mathjax} math rendering engine.
+* The {lib-luxon} date and time handler and formatter.
+* The {lib-nunjucks} templating engine.
+* The {lib-slugify} identifier slugifying library.
 
 You may find licenses for all of them as `.txt` files under the `licenses` folder, named according
 to the dependency they refer to (for instance, `licenses/nunjucks.txt` for the {nunjucks} license).
