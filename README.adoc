@@ -16,8 +16,8 @@ Firstly, you should run the `npm install` command to fetch and install the depen
 project to get it ready to execute locally.
 
 Using `node bin/cli.js`, you may interact with balaur's command-line interface. Using `npm link`,
-you may symlink this package's folder, making it invocable through its name instead, such as `balaur
-build`.
+you may symlink this package's folder, making it invocable through its name instead, such as
+`balaur build`.
 
 === Dependencies
 
