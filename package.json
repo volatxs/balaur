@@ -1,0 +1,42 @@
+{
+	"name": "balaur",
+	"version": "0.3.0-early",
+	"description": "Localized static blogsite builder",
+	"license": "SEE LICENSE IN LICENSE",
+	"author": "Volt <volt.contact@aster.cx>",
+	"type": "module",
+	"bin": "bin/cli.js",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/volatxs/balaur.git"
+	},
+	"scripts": {
+		"test": "node --test tests"
+	},
+	"devDependencies": {
+		"@asciidoctor/core": "~4",
+		"@swc/core": "~1",
+		"commander": "~15",
+		"es-toolkit": "~1",
+		"highlight.js": "~11",
+		"lightningcss": "~1",
+		"luxon": "~3",
+		"nunjucks": "~3",
+		"slugify": "~1"
+	},
+	"devEngines": {
+		"runtime": {
+			"name": "node",
+			"version": "~26",
+			"onFail": "error"
+		},
+		"packageManager": {
+			"name": "npm",
+			"version": "~11",
+			"onFail": "ignore"
+		}
+	},
+	"allowScripts": {
+		"@swc/core@1.16.32": true
+	}
+}

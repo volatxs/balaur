@@ -1,0 +1,54 @@
+= Balaur
+:showtitle:
+
+A localized static blogsite builder.
+
+*Note:* this README is in construction, and will contain much more information about the project in
+the future, as well as examples and exhaustive documentation of build options and this repository's
+file structure. For now, forgive me for its incomplete state.
+
+== Development
+
+To interact with this project's source code, you should use Node v26 (LTS) and its corresponding NPM
+version 11, however you may obtain them.
+
+Firstly, you should run the `npm install` command to fetch and install the dependencies of the
+project to get it ready to execute locally.
+
+Using `node bin/cli.js`, you may interact with balaur's command-line interface. Using `npm link`,
+you may symlink this package's folder, making it invocable through its name instead, such as `balaur
+build`.
+
+=== Dependencies
+
+Balaur currently depends on the following JavaScript packages/libraries.
+
+:asciidoctor: https://asciidoctor.org[Asciidoctor.js]
+:asciidoc: https://asciidoc.org[AsciiDoc]
+:commanderjs: https://github.com/tj/commander.js[Commander.js]
+:es-toolkit: https://es-toolkit.dev[es-toolkit]
+:highlightjs: https://highlightjs.org[highlight.js]
+:lightningcss: https://lightningcss.dev[Lightning CSS]
+:mathjax: https://www.mathjax.org[MathJax]
+:luxon: https://moment.github.io/luxon[Luxon]
+:nunjucks: https://mozilla.github.io/nunjucks[Nunjucks]
+:slugify: https://github.com/simov/slugify[slugify]
+
+* The {asciidoctor} parser and converter for {asciidoc}.
+* The {commanderjs} command-line interface handler.
+* The {es-toolkit} JavaScript utility library.
+* The {highlightjs} syntax highlighting engine.
+* The {lightningcss} CSS minifier.
+* The {mathjax} math rendering engine.
+* The {luxon} date and time handler and formatter.
+* The {nunjucks} templating engine.
+* The {slugify} identifier slugifying library.
+
+You may find licenses for all of them as `.txt` files under the `licenses` folder, named according
+to the dependency they refer to (for instance, `licenses/nunjucks.txt` for the {nunjucks} license).
+
+== Topic with AI in the name
+
+Because people always ask these days: I don't hate AI on any fundamental level, but I love learning
+about and writing software, so balaur is written (and designed), by hand, by me. This entire README
+is also hand-written. I hope that wraps it up.
