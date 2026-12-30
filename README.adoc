@@ -45,7 +45,8 @@ Balaur currently depends on the following JavaScript packages/libraries.
 * The {lib-slugify} identifier slugifying library.
 
 You may find licenses for all of them as `.txt` files under the `licenses` folder, named according
-to the dependency they refer to (for instance, `licenses/nunjucks.txt` for the {nunjucks} license).
+to the dependency they refer to (for instance, `licenses/nunjucks.txt` for the {lib-nunjucks}
+license).
 
 == Topic with AI in the name
 
